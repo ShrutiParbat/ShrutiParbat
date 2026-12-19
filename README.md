@@ -1,39 +1,28 @@
-# Hi, I'm Shruti Parbat 👋
-
-### 💻 MERN Stack Developer | BCA Graduate
-
-I've completed my MERN Stack training and enjoy developing web applications using modern technologies.
-
-I'm looking for an opportunity as a **MERN Stack Developer Fresher** where I can apply my skills and contribute to real-world projects.
-
-### 🛠️ Technical Skills
-
-- **Frontend:** HTML, CSS, JavaScript, React.js, Bootstrap
-- **Backend:** Node.js, Express.js
-- **Database:** MongoDB, SQL
-- **Authentication:** JWT, bcrypt
-- **Tools:** Git, GitHub, VS Code
-
 ### 🚀 Featured Projects
 
 **1. AI Image Description**
 
-An AI-powered application that generates descriptions for images.
+An AI-powered application that generates descriptions for uploaded images.
 
-[View Project →](https://github.com/ShrutiParbat/AI-Image-Description)
+[View Project](https://github.com/ShrutiParbat/AI-Image-Description)
 
 **2. Node Express JWT Auth**
 
-A backend authentication project using Node.js, Express.js, bcrypt, and JWT.
+A backend authentication project built using Node.js and Express.js, featuring user registration, login, bcrypt password hashing, and JWT-based authentication.
 
-[View Project →](https://github.com/ShrutiParbat/node-express-jwt-auth)
+[View Project](https://github.com/ShrutiParbat/node-express-jwt-auth)
 
-### 🎯 Career Goal
+**3. Employee Management System (C)**
 
-To start my career as a MERN Stack Developer and build secure, scalable, and user-friendly applications.
+A console-based employee management application developed using C programming to practice programming logic and core C concepts.
 
-### 📫 Connect With Me
+**Features:**
+- Add, display, search, update, and delete employee records.
+- Manage employee ID, name, age, gender, department, designation, and salary.
 
-- [GitHub](https://github.com/ShrutiParbat)
-- [LinkedIn](https://www.linkedin.com/in/shruti-santosh-parbat-17135034a/)
+**Concepts:** Structures, arrays, functions, strings, loops, if-else, and switch-case.
+
+**Project Type:** Console-Based Application
+
+[View Project](https://github.com/ShrutiParbat/Employee---Management-System-)
 
